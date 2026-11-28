@@ -1,0 +1,14 @@
+{
+    "env_name": "Pendulum",
+    "platform": "gym",
+    "sparsity_factor": 0.25,
+    "total_timesteps": 200000,
+    "steps_per_episode": 200,
+    "eval_interval_timesteps": 1000000,
+    "eval_episodes": 0,
+    "gamma": 0.99,
+    "overwrite_rewards": false,
+    "continuous": true,
+    "rewards": {},
+    "start_state": []
+}

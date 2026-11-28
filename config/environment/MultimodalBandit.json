@@ -1,0 +1,13 @@
+{
+    "env_name": "MultimodalBandit",
+    "platform": "gym",
+    "total_timesteps": 5000,
+    "steps_per_episode": 1,
+    "eval_interval_timesteps": 1000000,
+    "eval_episodes": 0,
+    "gamma": 0,
+    "overwrite_rewards": false,
+    "data_path": "env/assets/multimodal.npy",
+    "rewards": {},
+    "start_state": []
+}

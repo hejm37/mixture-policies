@@ -1,0 +1,13 @@
+{
+    "env_name": "ShapedMountainCar",
+    "platform": "gym",
+    "total_timesteps": 100000,
+    "steps_per_episode": 1000,
+    "eval_interval_timesteps": 4000,
+    "eval_episodes": 0,
+    "episodic": true,
+    "gamma": 0.99,
+    "overwrite_rewards": false,
+    "rewards": {},
+    "start_state": []
+}

@@ -1,0 +1,12 @@
+{
+    "env_name": "Hopper-v3",
+    "platform": "gym",
+    "total_timesteps": 1000000,
+    "steps_per_episode": 1000,
+    "eval_interval_timesteps": 10000,
+    "eval_episodes": 10,
+    "gamma": 0.99,
+    "overwrite_rewards": false,
+    "rewards": {},
+    "start_state": []
+}

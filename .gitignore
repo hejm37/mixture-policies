@@ -1,0 +1,19 @@
+# Results and plots
+results/
+plots/
+**/*.pkl
+**/*.npy
+!env/assets/multimodal.npy
+**/*.png
+!assets/*.png
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.ipynb
+venv/
+
+# Editors and OS
+.*.swp
+.*.un~
+**/*.DS_Store

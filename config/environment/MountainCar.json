@@ -1,0 +1,12 @@
+{
+    "env_name": "MountainCar",
+    "platform": "gym",
+    "total_timesteps": 500000,
+    "steps_per_episode": 1000,
+    "eval_interval_timesteps": 4000,
+    "eval_episodes": 0,
+    "gamma": 0.99,
+    "overwrite_rewards": true,
+    "rewards": {"timestep": -1.0, "goal": -1.0},
+    "start_state": []
+}

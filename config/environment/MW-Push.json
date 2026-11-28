@@ -1,0 +1,13 @@
+{
+    "env_name": "mw-push-v2",
+    "platform": "gym",
+    "total_timesteps": 3000000,
+    "steps_per_episode": 200,
+    "eval_interval_timesteps": 3000000,
+    "eval_episodes": 0,
+    "gamma": 0.99,
+    "overwrite_rewards": false,
+    "continuous": true,
+    "rewards": {},
+    "start_state": []
+}
